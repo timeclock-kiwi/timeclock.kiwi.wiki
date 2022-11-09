@@ -13,5 +13,25 @@ Make sure the people are in the group.
 Give it a name and assign the people from your Group to it. Then press save. 
 ![image](https://user-images.githubusercontent.com/55563000/195224056-1abb329c-1a55-437b-b54d-a4860f903872.png)
 
+## 4. On your Kiosk navigate to the website and login to the Kiosk. 
+Select your Kiosk from the Kiosk select screen. 
 
+## 5. Press the settings button labeled "..." in the top right corner. Select "Add to Home screen"
+![image](https://user-images.githubusercontent.com/55563000/200941764-14d4ec75-ffcc-4d1c-b824-0292ebb1c4a2.png)
 
+## 6. Press Add
+![image](https://user-images.githubusercontent.com/55563000/200941877-07724a0e-344a-478e-b2af-1688c69ea115.png)
+
+## 7. It will show up on the home screen like so. It also will also now open as a full screen app so without the top URL bar just like an installed app. 
+![image](https://user-images.githubusercontent.com/55563000/200941926-6421af90-d7a9-49b6-92cb-e710d85931b8.png)
+
+## 8. In the tablet settings here are some recommended settings. 
+These may vary by tablet make and model
+
+* Uninstall or disable every app except your web browser. This will make updates on the tablet much faster. 
+* Settings > Display > Adaptive brightness = Disabled
+* Settings > Display > Screen timeout = Never
+* Settings > Security > Screen lock = None
+* Settings > Notifications > Display status bar icons = Disabled
+* Settings > Battery > Battery optimization > Battery protection mode = On
+* Settings > Battery > Battery optimization > Battery maintenance mode = Enabled
