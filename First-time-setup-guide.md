@@ -22,7 +22,7 @@ Select your Kiosk from the Kiosk select screen.
 ## 6. Press Add
 ![image](https://user-images.githubusercontent.com/55563000/200941877-07724a0e-344a-478e-b2af-1688c69ea115.png)
 
-## 7. It will show up on the home screen like so. It also will also now open as a full screen app so without the top URL bar just like an installed app. 
+## 7. It will show up on the home screen like so. It will also now open as a full screen app so without the top URL bar just like an installed app. 
 ![image](https://user-images.githubusercontent.com/55563000/200941926-6421af90-d7a9-49b6-92cb-e710d85931b8.png)
 
 ## 8. In the tablet settings here are some recommended settings. 
