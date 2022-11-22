@@ -28,10 +28,16 @@ Select your Kiosk from the Kiosk select screen.
 ## 8. In the tablet settings here are some recommended settings. 
 These may vary by tablet make and model
 
-* Uninstall or disable every app except your web browser. This will make updates on the tablet much faster. 
-* Settings > Display > Adaptive brightness = Disabled
-* Settings > Display > Screen timeout = Never
-* Settings > Security > Screen lock = None
-* Settings > Notifications > Display status bar icons = Disabled
-* Settings > Battery > Battery optimization > Battery protection mode = On
-* Settings > Battery > Battery optimization > Battery maintenance mode = Enabled
+* Uninstall or disable every app except your web browser. This will make updating the tablet much faster. 
+* Settings > Display > Adaptive brightness = Disabled 
+  * Makes sure screen is always bright
+* Settings > Display > Screen timeout = Never 
+  * Keeps screen on 24/7
+* Settings > Security > Screen lock = None 
+  * If someone did end up locking the device by accident anyone will be able to unlock it without asking for help
+* Settings > Notifications > Display status bar icons = Disabled 
+  * Stops notifications from displaying so as not to distract users
+* Settings > Battery > Battery optimization > Battery protection mode = On 
+  * A setting that will enable Battery maintenance mode
+* Settings > Battery > Battery optimization > Battery maintenance mode = Enabled 
+  * Keeps battery charge between 40% - 60% so that battery stays cooler and life is extended
