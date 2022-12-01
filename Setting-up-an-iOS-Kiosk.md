@@ -6,6 +6,7 @@
 &nbsp;
 
 2. Open the Safari browser and navigate to timeclock.kiwi and sign in as a Kiosk. Select your Kiosk from the list. 
+
 &nbsp;
 
 
