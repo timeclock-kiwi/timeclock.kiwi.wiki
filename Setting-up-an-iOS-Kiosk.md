@@ -25,7 +25,7 @@
 
 &nbsp;
 
-5. Re-sign in to the Kiosk again.
+5. Sign in to the Kiosk again and it will stay signed in forever. 
 
 &nbsp;
 
