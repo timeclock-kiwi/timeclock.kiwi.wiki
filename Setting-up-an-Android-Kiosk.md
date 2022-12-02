@@ -21,8 +21,6 @@ Select your Kiosk from the Kiosk select screen.
 5. In the tablet settings here are some recommended settings. 
 These may vary by tablet make and model
 
-&nbsp;
-
 * Uninstall or disable every app except your web browser. This will make updating the tablet much faster. 
 * Settings > Display > Adaptive brightness = Disabled 
   * Makes sure screen is always bright
